@@ -1,0 +1,4 @@
+FROM openjdk:17
+WORKDIR /app
+EXPOSE 8080
+CMD ["echo","Backend container running"]
